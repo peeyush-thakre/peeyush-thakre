@@ -14,9 +14,9 @@
 
 I'm a Computer Science graduate passionate about **Data Analytics, Business Intelligence, and building practical data-driven applications**.
 
-I have hands-on experience with **Python, SQL, Excel, Power BI, Pandas, NumPy, SQLite, and Streamlit**, along with data cleaning, transformation, visualization, dashboard development, and database-driven application development.
+I have hands-on experience with **Python, Flask, SQL, Excel, Power BI, Pandas, NumPy, SQLite, and Streamlit**, along with data cleaning, transformation, visualization, dashboard development, and database-driven application development.
 
-I also enjoy building responsive web applications using **HTML5, CSS3, JavaScript** particularly for data presentation, content management, and marketing operations.
+I also enjoy building responsive web applications using **Python Flask, HTML5, CSS3, and JavaScript** particularly for data presentation, content management, and marketing operations.
 
 I enjoy working across the complete analytics workflow — from **data cleaning and transformation to analysis, visualization, reporting, and interactive application development**.
 
@@ -60,6 +60,7 @@ I enjoy working across the complete analytics workflow — from **data cleaning 
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ---
@@ -192,6 +193,40 @@ Added application search and filtering, interview tracking, follow-up management
 
 ---
 
+## 🧑‍💼 Job Portal Web Application
+
+### 🛠️ Tools Used
+
+- Python
+- Flask
+- SQLite / SQL
+- HTML5
+- CSS3
+- JavaScript
+
+### ⭐ Features
+
+- 🔐 User Authentication (Job Seekers & Employers)
+- 📢 Job Posting & Listing Management
+- 🔍 Search & Filter Job Openings
+- 📝 Online Job Application Submission
+- 📊 Application & Listing Dashboard
+- 🗄️ Relational Database Integration
+- 🔄 Full CRUD Operations
+- 📱 Responsive Web Interface
+
+### 📌 Project Highlights
+
+Built a full-stack **Job Portal Web Application** using **Python Flask** and SQL to connect job seekers and employers through a clean, database-driven interface.
+
+Implemented backend routing, form handling, and **CRUD operations** in Flask for managing job postings, user accounts, and job applications.
+
+Designed a responsive frontend using **HTML5, CSS3, and JavaScript** with dynamic template rendering to display job listings, search results, and application statuses.
+
+🔗 **Repository:** [Job-Portal-Web-Application](https://github.com/peeyush-thakre/Job-Portal-Web-Application)
+
+---
+
 ## 📱 Google Play Store Data Analysis
 
 ### 🛠️ Tools Used
@@ -312,6 +347,7 @@ Used **JavaScript/jQuery for form validation, DOM manipulation, dynamic tables, 
 ## 🐍 Python
 
 - Python
+- Flask
 - Pandas
 - NumPy
 - Matplotlib
@@ -320,6 +356,7 @@ Used **JavaScript/jQuery for form validation, DOM manipulation, dynamic tables, 
 
 ## 🌐 Web Development
 
+- Python Flask
 - HTML5
 - CSS3
 - JavaScript

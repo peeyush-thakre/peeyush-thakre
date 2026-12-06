@@ -2,9 +2,9 @@
 
 # 👋 Hi, I'm Peeyush Thakre
 
-### 📊 Aspiring Data Analyst | Power BI Developer | SQL Enthusiast
+### 📊 Aspiring Data Analyst | Aspiring Python Developer | SQL Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&duration=3000&pause=1000&color=00C4FF&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Power+BI+Developer;SQL+Enthusiast;Python+Developer;Turning+Data+Into+Insights!" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&duration=3000&pause=1000&color=00C4FF&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Aspiring+Python+Developer;SQL+Enthusiast;Python+Developer;Turning+Data+Into+Insights!" />
 
 </div>
 
@@ -12,15 +12,19 @@
 
 # 👨‍💻 About Me
 
-I'm a Computer Science graduate passionate about **Data Analytics, Business Intelligence, and building practical data-driven applications**.
+I'm a Computer Science graduate passionate about **Data Analytics, Business Intelligence, Python Development, and building practical data-driven applications.**
 
-I have hands-on experience with **Python, Flask, SQL, Excel, Power BI, Pandas, NumPy, SQLite, and Streamlit**, along with data cleaning, transformation, visualization, dashboard development, and database-driven application development.
+I have hands-on experience with **Python, Flask, SQL, Excel, Power BI, Pandas, NumPy, SQLite, and Streamlit**, along with data cleaning, data transformation, exploratory data analysis, visualization, dashboard development, and database management.
 
-I also enjoy building responsive web applications using **Python Flask, HTML5, CSS3, and JavaScript** particularly for data presentation, content management, and marketing operations.
+As an **Aspiring Python Developer**, I enjoy building responsive and database-driven web applications using **Python, Flask, HTML5, CSS3, and JavaScript**. I'm interested in developing scalable applications, backend functionality, REST APIs, and solutions that combine data processing with real-world business requirements.
 
-I enjoy working across the complete analytics workflow — from **data cleaning and transformation to analysis, visualization, reporting, and interactive application development**.
+I enjoy working across the complete development and analytics lifecycle — from **data processing and analysis to backend development, database integration, visualization, reporting, and application development**.
 
-🎯 **Goal:** Become a Professional Data Analyst and build impactful data-driven solutions.
+🎯 **Career Goals:**
+- **Aspiring Data Analyst:** Transform raw data into meaningful insights through analysis, visualization, and Business Intelligence.
+- **Aspiring Python Developer:** Build practical, efficient, and user-friendly applications using Python, Flask, SQL, and modern web technologies.
+
+I'm always eager to learn new technologies, solve real-world problems, and contribute to impactful projects.
 
 ---
 
@@ -79,34 +83,78 @@ I enjoy working across the complete analytics workflow — from **data cleaning 
 
 # 📊 Featured Projects
 
+## 🧑‍💼 Job Portal Web Application
+
+**Technologies:** Python, Flask, SQL, HTML5, CSS3, JavaScript
+
+Developed a full-stack job portal that connects job seekers and employers through a database-driven web application. Implemented Flask routes and backend functionality to manage user accounts, job postings, and applications.
+
+Added job search and filtering, online application submission, employer job management, and application-status views. Built a responsive interface with HTML, CSS, and JavaScript.
+
+**Key Features**
+- User authentication for job seekers and employers
+- Job posting, listing, search, and filtering
+- Online job application submission
+- Application and job-listing dashboards
+- Database integration and CRUD operations
+
+🔗 **Repository:** [Job-Portal-Web-Application](https://github.com/peeyush-thakre/Job-Portal-Web-Application)
+
+---
+
+## 💼 Smart Job Application Tracker
+
+**Technologies:** Python, SQLite, Streamlit, Pandas, SQL
+
+Built an interactive application tracker to organize job applications, monitor recruitment progress, and manage interview and follow-up activities. Designed an SQLite database and implemented CRUD operations for storing and updating application records.
+
+Created a Streamlit dashboard to summarize application statuses, with search and filtering features to make tracking easier. Added CSV export functionality using Pandas.
+
+**Key Features**
+- Add, edit, and delete job application records
+- Search and filter applications by status
+- Dashboard for application-status tracking
+- Interview and follow-up tracking
+- SQLite database integration and CSV export
+
+🔗 **Repository:** [Smart-Job-Application-Tracker](https://github.com/peeyush-thakre/Smart-Job-Application-Tracker)
+
+---
+
+## 🌐 Marketing Operations Portal
+
+**Technologies:** HTML5, CSS3, JavaScript, jQuery, JSON, LocalStorage
+
+Developed a responsive marketing operations portal for managing campaigns and website content. Implemented campaign creation, editing, deletion, search, and filtering, along with status, budget, and date management.
+
+Built a content-authoring workflow to create, edit, preview, publish, and unpublish content. Added dashboard metrics and used JavaScript/jQuery for form validation, DOM manipulation, and dynamic UI updates. LocalStorage provides client-side data persistence.
+
+**Key Features**
+- Campaign dashboard and campaign management
+- Search, filtering, editing, and deletion
+- Content authoring and publish/unpublish workflow
+- Form validation and dynamic tables
+- KPI display and LocalStorage persistence
+- Responsive desktop, tablet, and mobile interface
+
+🔗 **Repository:** [Marketing-Operations-Portal](https://github.com/peeyush-thakre/Marketing-Operations-Portal)
+
+---
+
 ## 📌 Sales Data Dashboard
 
-### 🛠️ Tools Used
+**Technologies:** Power BI, SQL, Excel, DAX, Power Query
 
-- Power BI
-- SQL
-- Excel
-- DAX
-- Power Query
+Created an interactive Power BI dashboard to analyze sales, profit, orders, customer segments, products, and regional performance. Cleaned and transformed source data using Power Query and developed DAX measures for key business metrics.
 
-### ⭐ Features
+Used KPI cards, slicers, maps, and interactive charts to explore year-wise trends, category performance, shipping modes, and regional results.
 
-- 📈 KPI Cards
-- 🌍 Interactive Map
-- 📊 Sales by Category
-- 📍 Region & State Filters
-- 🚚 Ship Mode Analysis
-- 📅 Year-wise Analysis
-- 💰 Sales & Profit Analysis
-- 👥 Customer Segment Analysis
-
-### 📌 Project Highlights
-
-Developed an interactive **Power BI Sales Dashboard** to analyze sales, revenue, profit, customers, products, and regional performance.
-
-Cleaned and transformed raw data using **Power Query** and created **DAX measures and KPIs** for Total Sales, Total Profit, Profit Margin, and Orders.
-
-Used interactive **filters, slicers, maps, and visualizations** to identify sales trends, top-performing products, profitable regions, and business improvement opportunities.
+**Key Features**
+- KPI cards for sales, profit, and orders
+- Sales and profit analysis by category and region
+- Customer-segment and shipping-mode analysis
+- Year-wise trends, maps, filters, and slicers
+- Power Query transformations and DAX measures
 
 🔗 **Repository:** [Sales-Data-Dashboard](https://github.com/peeyush-thakre/Sales-Data-Dashboard)
 
@@ -114,199 +162,39 @@ Used interactive **filters, slicers, maps, and visualizations** to identify sale
 
 ## 👥 HR Employee Attrition Analysis
 
-### 🛠️ Tools Used
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, MySQL, Power BI
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- MySQL
-- Power BI
-- Jupyter Notebook
-- DAX / Power Query
+Analyzed employee attrition data to explore why employees leave an organization and identify patterns across departments, job roles, overtime, job satisfaction, income, and tenure.
 
-### ⭐ Features
+Performed data cleaning, quality checks, and exploratory data analysis using Python libraries. Used MySQL queries for HR reporting and Power BI visualizations to communicate attrition trends and workforce insights.
 
-- 📊 Employee Attrition Rate Analysis
-- 🏢 Department-wise Attrition
-- 💼 Job Role Analysis
-- ⏱️ Overtime and Attrition Analysis
-- 😊 Job Satisfaction Analysis
-- 💰 Monthly Income Comparison
-- 📍 Distance from Home Analysis
-- 🧹 Data Quality Checks and Data Cleaning
-- 🔎 Exploratory Data Analysis (EDA)
-- 🗄️ SQL-based HR Reporting
-- 📈 Power BI Reporting
-
-### 📌 Project Highlights
-
-Analyzed employee attrition data to identify patterns across **departments, job roles, overtime, job satisfaction, monthly income, and tenure**.
-
-Performed data quality checks and exploratory data analysis using **Python, Pandas, NumPy, Matplotlib, and Seaborn** to understand employee retention trends.
-
-Wrote **MySQL queries** for employee counts, department analysis, income comparisons, tenure categories, and exploratory attrition risk scoring.
-
-Used **Power BI** to explore HR metrics and present attrition-related insights through reporting and visualizations.
+**Key Features**
+- Employee attrition-rate and department analysis
+- Job-role, overtime, and job-satisfaction analysis
+- Monthly-income and tenure comparisons
+- Data cleaning, quality checks, and exploratory analysis
+- SQL-based reporting and Power BI visualizations
 
 🔗 **Repository:** [HR_Employee_Attrition_Analysis](https://github.com/peeyush-thakre/HR_Employee_Attrition_Analysis)
 
 ---
 
-## 💼 Smart Job Application Tracker
-
-### 🛠️ Tools Used
-
-- Python
-- SQLite
-- Streamlit
-- Pandas
-- SQL
-
-### ⭐ Features
-
-- 📋 Job Application Management
-- ➕ Add Job Applications
-- ✏️ Edit Applications
-- 🗑️ Delete Applications
-- 🔍 Search Applications
-- 🔎 Filter Applications by Status
-- 📊 Application Dashboard
-- 🎯 Interview Tracking
-- 🔔 Follow-up Tracking
-- 📥 CSV Export
-- 🗄️ SQLite Database
-- 🔄 CRUD Operations
-
-### 📌 Project Highlights
-
-Developed an interactive **Job Application Tracking System** using Python, SQLite, and Streamlit to manage job applications, interviews, and follow-up activities.
-
-Designed a relational **SQLite database** and implemented SQL operations including **INSERT, SELECT, UPDATE, and DELETE** for application management.
-
-Built a Streamlit dashboard to monitor **Total Applications, Applied, Pending, Interview, Selected, and Rejected** applications.
-
-Added application search and filtering, interview tracking, follow-up management, and **CSV export using Pandas**.
-
-🔗 **Repository:** [Smart-Job-Application-Tracker](https://github.com/peeyush-thakre/Smart-Job-Application-Tracker)
-
----
-
-## 🧑‍💼 Job Portal Web Application
-
-### 🛠️ Tools Used
-
-- Python
-- Flask
-- SQLite / SQL
-- HTML5
-- CSS3
-- JavaScript
-
-### ⭐ Features
-
-- 🔐 User Authentication (Job Seekers & Employers)
-- 📢 Job Posting & Listing Management
-- 🔍 Search & Filter Job Openings
-- 📝 Online Job Application Submission
-- 📊 Application & Listing Dashboard
-- 🗄️ Relational Database Integration
-- 🔄 Full CRUD Operations
-- 📱 Responsive Web Interface
-
-### 📌 Project Highlights
-
-Built a full-stack **Job Portal Web Application** using **Python Flask** and SQL to connect job seekers and employers through a clean, database-driven interface.
-
-Implemented backend routing, form handling, and **CRUD operations** in Flask for managing job postings, user accounts, and job applications.
-
-Designed a responsive frontend using **HTML5, CSS3, and JavaScript** with dynamic template rendering to display job listings, search results, and application statuses.
-
-🔗 **Repository:** [Job-Portal-Web-Application](https://github.com/peeyush-thakre/Job-Portal-Web-Application)
-
----
-
 ## 📱 Google Play Store Data Analysis
 
-### 🛠️ Tools Used
+**Technologies:** Python, Pandas, NumPy, Plotly, NLTK/VADER, Jupyter Notebook, HTML, CSS, JavaScript
 
-- Python
-- Pandas
-- NumPy
-- Plotly
-- NLTK / VADER
-- Scikit-learn
-- Jupyter Notebook
-- HTML / CSS / JavaScript
+Analyzed Google Play Store app data and user reviews to explore app categories, ratings, installations, pricing, revenue, update trends, and user sentiment. Performed data cleaning, transformation, feature engineering, and exploratory analysis using Pandas and NumPy.
 
-### ⭐ Features
+Applied VADER sentiment analysis to user reviews and created interactive Plotly visualizations. Combined the visualizations into an HTML dashboard to present the findings.
 
-- 🧹 Data Cleaning & Preprocessing
-- 🔄 Data Transformation & Feature Engineering
-- 📊 Exploratory Data Analysis
-- 📱 App Category & Genre Analysis
-- ⭐ App Rating Analysis
-- 📥 Installation Analysis
-- 💰 Revenue Analysis
-- 🆓 Free vs Paid App Analysis
-- 📈 App Update Trend Analysis
-- 💬 User Review Sentiment Analysis
-- 📊 Interactive Plotly Visualizations
-- 🌐 Interactive HTML Dashboard
+**Key Features**
+- Data cleaning, preprocessing, and feature engineering
+- App category, rating, and installation analysis
+- Free-versus-paid app and revenue analysis
+- App update trends and review sentiment analysis
+- Interactive Plotly charts and HTML dashboard
 
-### 📌 Project Highlights
-
-Analyzed Google Play Store application data and user reviews to identify patterns in **categories, ratings, installations, pricing, revenue, updates, and user sentiment**.
-
-Performed data cleaning, transformation, exploratory analysis, and feature engineering using **Pandas and NumPy**.
-
-Used **VADER sentiment analysis** to analyze user reviews and created interactive visualizations using **Plotly**.
-
-Built an interactive HTML dashboard combining multiple visualizations and analytical insights.
-
-🔗 **Repository:** [Google-Play-store-data-analytics]([https://github.com/peeyush-thakre/Google-Play-store-data-analytics](https://github.com/peeyush-thakre/Google-Play-store-Analysis))
-
----
-
-## 🌐 Marketing Operations Portal
-
-### 🛠️ Tools Used
-
-- HTML5
-- CSS3
-- JavaScript
-- jQuery
-- JSON
-- LocalStorage
-- Responsive Web Design
-
-### ⭐ Features
-
-- 📊 Marketing Campaign Dashboard
-- 📢 Campaign Creation & Management
-- ✏️ Edit & Delete Campaigns
-- 🔍 Search & Filter Campaigns
-- 📝 Website Content Authoring
-- 📤 Publish & Unpublish Content
-- ✅ Form Validation
-- 🔄 Dynamic Tables & DOM Manipulation
-- 💾 LocalStorage Data Persistence
-- 📱 Responsive Desktop, Tablet & Mobile UI
-
-### 📌 Project Highlights
-
-Developed a responsive **Marketing Operations and Content Authoring Portal** using HTML5, CSS3, JavaScript, and jQuery to manage marketing campaigns and website content.
-
-Implemented campaign management functionality including **create, edit, delete, search, filtering, campaign status, budget, and date management**.
-
-Built a **content authoring workflow** that allows users to create, edit, preview, publish, and unpublish website content and marketing assets.
-
-Created an interactive marketing dashboard displaying **campaign KPIs, budget, conversion rate, campaign status, and performance metrics**.
-
-Used **JavaScript/jQuery for form validation, DOM manipulation, dynamic tables, and interactive UI components**, with LocalStorage used to persist campaign and content data.
-
-🔗 **Repository:** [Marketing-Operations-Portal](https://github.com/peeyush-thakre/Marketing-Operations-Portal)
+🔗 **Repository:** [Google-Play-store-data-analytics](https://github.com/peeyush-thakre/Google-Play-store-data-analytics)
 
 ---
 

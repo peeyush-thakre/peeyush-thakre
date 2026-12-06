@@ -137,7 +137,7 @@ Built a content-authoring workflow to create, edit, preview, publish, and unpubl
 - KPI display and LocalStorage persistence
 - Responsive desktop, tablet, and mobile interface
 
-🔗 **Repository:** [Marketing-Operations-Portal](https://github.com/peeyush-thakre/Marketing-Operations-Portal)
+🔗 **Repository:** [Marketing-Operations-Portal](https://github.com/peeyush-thakre/Marketing-Campaign-Management-Content-Authoring-Portal/tree/main)
 
 ---
 
